@@ -19,7 +19,27 @@ PROJECTS={
         ],
         'challenges' : 'The main challenge was implementing a source payment flow while maintaining',
         'github' : 'https://github.com/',
-        'live_demo' : 'https://github.com/Simon-MBS/PORTIFOLIO'
+        'live_demo' : 'https://github.com/Simon-MBS/PORTFOLIO'
+
+    },
+    'project-two':{
+        'id' : 'project-two',
+        'tittle' : 'GYM Management System',
+        'short_description' : 'A colaborative task amangement tool for Gyms',
+        'image' : 'p2.jpg',
+        'technologies' : ['flask', 'React', 'postgreSQL', 'Stripe API '],
+        'description' : 'Our Gym management solutions deliver end-to-end protection for commercial, industrial, and residential environments, combining robust hardware with intelligent software.We design, install, and maintain CCTV surveillance systems, access control solutions, biometric time & attendance, alarm systems, electric fences, automatic gates, and turnstile barriers. Each solution is customized through site surveys and risk assessments to ensure maximum coverage, reliability, and compliance. Our systems support remote monitoring, real-time alerts, and centralized management, enabling clients to control access, deter threats, and improve operational efficiency. Backed by professional installation and ongoing maintenance, we provide secure, scalable, and future-ready security infrastructure.',
+        'features' : [
+            'Real time member management',
+            'Product catalogue with search and filtering',
+            'Gym class categories',
+            'Milti payment integration',
+            'Admin dashboard for inventory management',
+            'personnalised gym member management'
+        ],
+        'challenges' : 'The main challenge was implementing a source payment flow',
+        'github' : 'https://github.com/',
+        'live_demo' : 'https://github.com/Simon-MBS/PORTFOLIO'
 
     }
 }
@@ -34,8 +54,8 @@ def index():
 def about():
     return render_template('about.html')
 
-@app.route('/portifolio')
-def portifolio():
+@app.route('/portfolio')
+def portfolio():
 
     #portifolio details
     projects = [ #pass the simplified project data here
@@ -51,7 +71,7 @@ def portifolio():
     ]
 
 
-    return render_template('portifolio.html',projects=projects)
+    return render_template('portfolio.html',projects=projects)
 
 # add a rouet to access each project by ID
 @app.route('/project/<project_id>')

@@ -17,7 +17,7 @@
                         <div class="card-body">
                             <h5 class="card-tittle">{{project.tittle}}</h5>
                             <p class="text-muted card-text">{{ project.description }}</p>
-                            <a href="#" class="btn btn-primary">View project</a>
+                            <a href="{{url_for('project_details', project_id=project.id)}}" class="btn btn-primary">View project</a>
                         </div>
                     </div>
                 </div>
